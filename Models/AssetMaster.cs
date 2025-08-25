@@ -18,6 +18,7 @@
         // Navigation properties for GETs only
         public ICollection<Challans> Challans { get; set; }
         public ICollection<OpeningEntry> OpeningEntries { get; set; }
+        public ICollection<Purchase> Purchases { get; set; }
     }
 
 
